@@ -123,7 +123,7 @@ const order = String(project.data.order).padStart(2, "0");
       map.getPane("worldOutline").style.zIndex = "150";
       map.getPane("worldOutline").style.pointerEvents = "none";
 
-      const outline = L.imageOverlay("assets/world-map.svg", [[-90, -180], [90, 180]], {
+      const outline = L.imageOverlay("assets/world-map.svg", [[-85.05112878, -180], [85.05112878, 180]], {
         pane: "worldOutline",
         opacity: 0.72,
         interactive: false,
