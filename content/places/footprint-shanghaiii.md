@@ -5,7 +5,6 @@ location: 中国 · 上海
 date: 2025-07-03
 lat: 31.23
 lng: 121.47
-cover: media/202611042312031552.jpg
 gallery:
   - media/202611042312031532.jpg
   - media/202611042312031552.jpg
