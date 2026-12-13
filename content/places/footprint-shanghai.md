@@ -5,6 +5,7 @@ location: 福建 · 平潭
 date: 2025-06-16
 lat: 25.2
 lng: 120
+cover: media/202611041741141512.jpg
 gallery:
   - media/202611041741111472.jpg
   - media/202611041741121482.jpg
