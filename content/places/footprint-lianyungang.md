@@ -5,6 +5,11 @@ location: 江苏 · 连云港
 date: 2026-01-01
 lat: 34.46
 lng: 119.05
+gallery:
+  - media/img20260102150330.jpg
+  - media/mmexport1767365651764.jpg
+  - media/img20260103113542.jpg
+  - media/img20260103131701.jpg
 draft: false
 ---
 2026的第一天，跟老朋友来到了这座海边的城市。
