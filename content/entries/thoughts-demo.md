@@ -1,6 +1,6 @@
 ---
 category: thoughts
-urlSlug: thought-01
+urlSlug: thoughts-01
 title: Take it Eazin！
 date: 2026-05-18
 summary: 看蒲熠星演唱会有感
