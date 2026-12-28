@@ -1,10 +1,13 @@
 ---
 category: collection
-urlSlug: collections-music
-title: 音乐
-date: 2026-11-01
-summary: 喜欢陈奕迅
+urlSlug: collections-music2611
+title: 10月歌单
+date: 2026-10-31
+summary: 假如世界充满如果
 draft: false
 ---
-[G](https://i2.y.qq.com/n3/other/pages/details/playlist.html?platform=11&appshare=android_qq&appversion=20090803&hosteuin=oKoz7KEioi6i7v**&id=6118056407&ADTAG=wxfshare)
+10月，q音给我的关键词是“如果”。假如世界总是充满了如果，那么人们的心灵会更加勇敢和梦幻吗？
 
+[1.天龙八部之宿敌-许嵩](https://c6.y.qq.com/base/fcgi-bin/u?__=JpkzPbghUA72)
+
+> 会在何处见到你，莫非前尘已注定
