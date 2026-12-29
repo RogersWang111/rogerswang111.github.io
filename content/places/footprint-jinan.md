@@ -5,6 +5,11 @@ location: 山东 · 济南
 date: 2026-05-01
 lat: 36.72
 lng: 117.12
+gallery:
+  - media/img20260502161502.jpg
+  - media/000022.jpg
+  - media/retouch-2026050220075806.jpg
+  - media/retouch-2026050221484829.jpg
 draft: false
 ---
 五一假期，决定来济南拜访一下老同学。
