@@ -1,6 +1,6 @@
 ---
 category: collection
-urlSlug: collections-music2611
+urlSlug: collections-music2610
 title: 10月歌单
 date: 2026-10-31
 summary: 假如世界充满如果
